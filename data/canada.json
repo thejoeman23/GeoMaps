@@ -1,0 +1,23 @@
+{
+  "id": "canada",
+  "name": "Canada",
+
+  "drivingSide": "right",
+  "measurementSystem": "metric",
+
+  "languages": {
+    "default": ["en"],
+    "regions": {
+      "quebec": ["fr"],
+      "new-brunswick": ["en", "fr"]
+    }
+  },
+
+  "stopSigns": {
+    "default": ["stop"],
+    "regions": {
+      "quebec": ["arrêt"],
+      "new-brunswick": ["stop", "arrêt"]
+    }
+  }
+}
